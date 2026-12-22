@@ -95,7 +95,7 @@ I’m a technology enthusiast focused on expanding my knowledge and honing my pr
 
 ## Portfolio
 
-Here is my portfolio! [Click Here](https://portfolio-public-kappa.vercel.app/)
+Here is my portfolio! [Click Here](https://pradeepto.qzz.io)
 
 <h2> <img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" alt="Fire" height="25" style=vertical-align: middle;> Connect with me </h2>
 
